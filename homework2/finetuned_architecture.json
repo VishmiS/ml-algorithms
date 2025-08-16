@@ -1,0 +1,426 @@
+[
+  {
+    "type": "Conv2D",
+    "name": "conv1",
+    "in_channels": 3,
+    "out_channels": 64,
+    "kernel_size": [
+      7,
+      7
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 64,
+    "name": "batchnorm_1"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_2"
+  },
+  {
+    "type": "MaxPool2D",
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      2,
+      2
+    ],
+    "padding": [
+      1,
+      1
+    ],
+    "name": "pool_3"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer1.0.conv1",
+    "in_channels": 64,
+    "out_channels": 64,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 64,
+    "name": "batchnorm_5"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_6"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer1.0.conv2",
+    "in_channels": 64,
+    "out_channels": 64,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 64,
+    "name": "batchnorm_8"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer1.1.conv1",
+    "in_channels": 64,
+    "out_channels": 64,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 64,
+    "name": "batchnorm_10"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_11"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer1.1.conv2",
+    "in_channels": 64,
+    "out_channels": 64,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 64,
+    "name": "batchnorm_13"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer2.0.conv1",
+    "in_channels": 64,
+    "out_channels": 128,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 128,
+    "name": "batchnorm_15"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_16"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer2.0.conv2",
+    "in_channels": 128,
+    "out_channels": 128,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 128,
+    "name": "batchnorm_18"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 128,
+    "name": "batchnorm_19"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer2.1.conv1",
+    "in_channels": 128,
+    "out_channels": 128,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 128,
+    "name": "batchnorm_21"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_22"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer2.1.conv2",
+    "in_channels": 128,
+    "out_channels": 128,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 128,
+    "name": "batchnorm_24"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer3.0.conv1",
+    "in_channels": 128,
+    "out_channels": 256,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 256,
+    "name": "batchnorm_26"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_27"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer3.0.conv2",
+    "in_channels": 256,
+    "out_channels": 256,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 256,
+    "name": "batchnorm_29"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 256,
+    "name": "batchnorm_30"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer3.1.conv1",
+    "in_channels": 256,
+    "out_channels": 256,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 256,
+    "name": "batchnorm_32"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_33"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer3.1.conv2",
+    "in_channels": 256,
+    "out_channels": 256,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 256,
+    "name": "batchnorm_35"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer4.0.conv1",
+    "in_channels": 256,
+    "out_channels": 512,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 512,
+    "name": "batchnorm_37"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_38"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer4.0.conv2",
+    "in_channels": 512,
+    "out_channels": 512,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 512,
+    "name": "batchnorm_40"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 512,
+    "name": "batchnorm_41"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer4.1.conv1",
+    "in_channels": 512,
+    "out_channels": 512,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 512,
+    "name": "batchnorm_43"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_44"
+  },
+  {
+    "type": "Conv2D",
+    "name": "layer4.1.conv2",
+    "in_channels": 512,
+    "out_channels": 512,
+    "kernel_size": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "padding": "same"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 512,
+    "name": "batchnorm_46"
+  },
+  {
+    "type": "GlobalAvgPool2D",
+    "name": "gap_47"
+  },
+  {
+    "type": "Flatten",
+    "name": "flatten_48"
+  },
+  {
+    "type": "BatchNorm2D",
+    "num_features": 512,
+    "name": "batchnorm_49"
+  },
+  {
+    "type": "ReLU",
+    "name": "relu_50"
+  }
+]

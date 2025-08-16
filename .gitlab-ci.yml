@@ -1,0 +1,6 @@
+# .gitlab-ci.yml for student repository
+include:
+  - project: 'padas/25ss-mllab/ml-templates'
+    file: 'ml-evaluation.yml'
+
+# No additional configuration needed
